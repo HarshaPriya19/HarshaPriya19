@@ -1,52 +1,70 @@
-<h1 align="center">HARSHA PRIYA PUTTA</h1>
+# HARSHA PRIYA PUTTA 👋
 
-<p align="center">
-  Computer Science and Engineering student<br>
-  Software development · AI/ML · backend engineering
-</p>
+### Software Development · AI/ML · LLM & RAG
 
-<p align="center">
-  <a href="mailto:harshapriyaputta@gmail.com">harshapriyaputta@gmail.com</a>
-  ·
-  <a href="https://www.linkedin.com/in/harsha-priya-putta-22727928a">LinkedIn</a>
-</p>
+I'm a Computer Science and Engineering student interested in building practical software systems, exploring machine learning, and understanding how intelligent applications work behind the scenes.
 
-Hi, I'm Harsha 👋
+I enjoy working across the development stack — from designing backend APIs and data pipelines to experimenting with ML models and integrating AI capabilities into applications.
 
-I like projects that can be cloned and run. These are the ones I'd open first.
+I value **working implementations, clean architecture, reproducible experiments, and measurable results** over projects that simply look impressive on paper.
 
-Most of my projects are Python backends, with machine learning where it earns a place.
-I like a setup that runs locally, and a result you can actually check.
+---
 
-## 🧰 Skills
+### 🔍 Areas of Interest
 
-Used in the projects below.
+- **Software Engineering:** Backend development, REST APIs, database design and system fundamentals.
+- **Artificial Intelligence:** Machine Learning, Deep Learning, LLM applications and RAG systems.
+- **Applied Research:** Model evaluation, explainability, anomaly detection and trustworthy AI.
 
-**Languages** · `Python` `SQL`
+### 🛠️ Technologies & Tools
 
-**Backend** · `FastAPI` `Flask`
+**Languages**
 
-**Data and ML** · `pandas` `scikit-learn` `XGBoost` `PyTorch` `Whisper` `sentence-transformers` `FAISS`
+Python · Java · JavaScript · SQL
 
-**Data stores** · `SQLite` `PostgreSQL`
+**Backend & Frameworks**
 
-**Apps** · `Streamlit`
+Flask · FastAPI · REST APIs · SQLAlchemy
 
-**Tools** · `Docker` `pytest`
+**AI / ML**
 
-## 📂 Projects
+PyTorch · Scikit-learn · Rasa · NLP · RAG · Whisper
 
-🌱 **[Nexora](https://github.com/HarshaPriya19/nexora)**  
-LLM gateway with routing, retries, token and cost tracking, and a small agent benchmark. The default run uses a mock provider and SQLite.
+**Databases & Tools**
 
-🔎 **[QUERY-RAG](https://github.com/HarshaPriya19/QUERY-RAG)**  
-Retrieval experiment on query rewriting, including rewrites that fetch the wrong passage and a judge that can reject them.
+MySQL · SQLite · Git · GitHub · VS Code
 
-☀️ **[HelioWatch](https://github.com/HarshaPriya19/HelioWatch)**  
-Forecasts the next 15 minutes of AC power for one public NREL array and, when the miss is large, checks the other sensors for a possible cause.
+---
 
-🍽️ **[DeliverWise](https://github.com/HarshaPriya19/DeliverWise)**  
-Restaurant analytics API and dashboard for delivery-delay prediction and rule-based recommendations.
+### 🚀 Featured Work
 
-🎧 **[AI Meeting Intelligence](https://github.com/HarshaPriya19/AI_agents)**  
-Flask app that turns meeting audio or a transcript into a summary, decisions, and action items.
+A few projects that represent the kind of problems I enjoy working on:
+
+| Project | Focus |
+|---|---|
+| **QUERY-RAG** | Retrieval-augmented generation, query rewriting and answer evaluation |
+| **MeetMind AI** | Audio processing, speaker diarization and AI-powered meeting insights |
+| **WellBot** | Conversational AI with backend integration and database management |
+| **DeliverWise** | Backend development and restaurant analytics |
+| **ThreadSense** | Deepfake detection and trustworthy AI research exploration |
+
+---
+
+### 📌 What I'm Currently Exploring
+
+- Strengthening my software engineering and problem-solving fundamentals.
+- Building a deeper understanding of backend architecture and system design.
+- Exploring LLM engineering, retrieval systems and applied machine learning.
+- Working on research-oriented projects involving explainability and trustworthy AI.
+
+---
+
+### 🤝 Let's Connect
+
+I'm always interested in discussing software engineering, AI research, interesting technical ideas and opportunities to collaborate.
+
+[LinkedIn](https://www.linkedin.com/in/harsha-priya-putta-22727928a/) · [GitHub](https://github.com/HarshaPriya19)
+
+---
+
+<sub>Building, experimenting, learning — one project at a time.</sub>
