@@ -1,4 +1,4 @@
-# HARSHA PRIYA PUTTA 👋
+# HARSHA PRIYA PUTTA :)
 
 ### Software Development · AI/ML · LLM & RAG
 
