@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="assets/hello.gif" width="220" alt="A cartoon girl waving hello from behind a laptop">
-</p>
-
-<h1 align="center">Harsha Priya Putta</h1>
+<h1 align="center">HARSHA PRIYA PUTTA</h1>
 
 <p align="center">
   Computer Science and Engineering student<br>
@@ -10,12 +6,17 @@
 </p>
 
 <p align="center">
+  <a href="mailto:harshapriyaputta@gmail.com">harshapriyaputta@gmail.com</a>
+  ·
   <a href="https://www.linkedin.com/in/harsha-priya-putta-22727928a">LinkedIn</a>
 </p>
 
 Hi, I'm Harsha 👋
 
 I like projects that can be cloned and run. These are the ones I'd open first.
+
+Most of my projects are Python backends, with machine learning where it earns a place.
+I like a setup that runs locally, and a result you can actually check.
 
 ## 🧰 Skills
 
