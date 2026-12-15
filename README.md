@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hello.gif" width="200" alt="A small cartoon waving hello from behind a laptop">
+  <img src="assets/hello.gif" width="220" alt="A cartoon girl waving hello from behind a laptop">
 </p>
 
 <h1 align="center">Harsha Priya Putta</h1>
