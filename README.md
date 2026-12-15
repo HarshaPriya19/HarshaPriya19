@@ -63,7 +63,7 @@ A few projects that represent the kind of problems I enjoy working on:
 
 I'm always interested in discussing software engineering, AI research, interesting technical ideas and opportunities to collaborate.
 
-[LinkedIn](https://www.linkedin.com/in/harsha-priya-putta-22727928a/) · [GitHub](https://github.com/HarshaPriya19)
+[LinkedIn](https://www.linkedin.com/in/harsha-priya-putta-22727928a/) · 
 
 ---
 
